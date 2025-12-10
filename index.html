@@ -1,48 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services Cards</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Services — Cards</title>
+    <meta name="description" content="Professional services cards — responsive, accessible sample." />
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>Our Services</h1>
-        <p class="subtitle">Discover what we can do for you</p>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Our Services</h1>
+            <p class="site-lead">Solutions tailored to help your business grow.</p>
+        </div>
     </header>
-    <div class="container">
-        <div class="card">
-            <div class="circle">
-                <h2>01</h2>
-            </div>
-            <div class="content">
-                <h3>Web Design</h3>
-                <p>Create stunning and responsive websites that captivate your audience and drive engagement.</p>
-                <a href="#">Learn More</a>
-            </div>
+
+    <main>
+        <section class="container services" aria-label="Services list">
+            <ul class="services-grid" role="list">
+                <li class="service-card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"></path><path d="M12 3v18"></path></svg>
+                    </div>
+                    <h2 class="card-title">Design</h2>
+                    <p class="card-desc">User-centered UI/UX design for web and mobile products.</p>
+                    <a class="card-cta" href="#" role="button" aria-label="Learn more about Design">Learn more</a>
+                </li>
+
+                <li class="service-card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l4 7H8l4-7z"></path><path d="M6 13h12v7H6z"></path></svg>
+                    </div>
+                    <h2 class="card-title">Development</h2>
+                    <p class="card-desc">Modern web development using performant, accessible practices.</p>
+                    <a class="card-cta" href="#" role="button" aria-label="Learn more about Development">Learn more</a>
+                </li>
+
+                <li class="service-card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a7 7 0 0 0 0-6"></path></svg>
+                    </div>
+                    <h2 class="card-title">Marketing</h2>
+                    <p class="card-desc">Data-driven marketing to reach and convert customers.</p>
+                    <a class="card-cta" href="#" role="button" aria-label="Learn more about Marketing">Learn more</a>
+                </li>
+
+                <li class="service-card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="14" rx="2"></rect><path d="M7 21h10"></path></svg>
+                    </div>
+                    <h2 class="card-title">Consulting</h2>
+                    <p class="card-desc">Strategy and advisory to align technology with goals.</p>
+                    <a class="card-cta" href="#" role="button" aria-label="Learn more about Consulting">Learn more</a>
+                </li>
+
+                <li class="service-card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    </div>
+                    <h2 class="card-title">Cloud</h2>
+                    <p class="card-desc">Managed cloud services and infrastructure automation.</p>
+                    <a class="card-cta" href="#" role="button" aria-label="Learn more about Cloud">Learn more</a>
+                </li>
+
+                <li class="service-card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6"></path><path d="M6 8h12"></path></svg>
+                    </div>
+                    <h2 class="card-title">Support</h2>
+                    <p class="card-desc">Reliable technical support and maintenance plans.</p>
+                    <a class="card-cta" href="#" role="button" aria-label="Learn more about Support">Learn more</a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 — Your Company. <a href="#" class="footer-link">Contact</a></p>
         </div>
-        <div class="card">
-            <div class="circle">
-                <h2>02</h2>
-            </div>
-            <div class="content">
-                <h3>Development</h3>
-                <p>Build powerful web applications with cutting-edge technologies and best practices.</p>
-                <a href="#">Learn More</a>
-            </div>
-        </div>
-        <div class="card">
-            <div class="circle">
-                <h2>03</h2>
-            </div>
-            <div class="content">
-                <h3>Marketing</h3>
-                <p>Boost your online presence with strategic digital marketing solutions.</p>
-                <a href="#">Learn More</a>
-            </div>
-        </div>
-    </div>
+    </footer>
+
 </body>
 </html>
